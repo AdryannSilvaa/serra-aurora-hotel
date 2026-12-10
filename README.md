@@ -10,7 +10,7 @@
 Site de um hotel boutique **fictício** em Campos do Jordão, feito em React.
 Visual claro em creme, verde floresta e latão, com tipografia Cormorant Garamond + Manrope e animações suaves.
 
-![Página inicial](docs/home.png)
+![Página inicial](docs/home.jpg)
 
 ## Páginas
 
